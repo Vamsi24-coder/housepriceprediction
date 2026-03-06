@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large Data files (Optional: uncomment if you want to exclude them)
+# properties.csv
+# properties_enhanced.csv
+# house_price_model.joblib
+
+# Debugging
+retraining_results.txt
+training_results.txt
+debug.log

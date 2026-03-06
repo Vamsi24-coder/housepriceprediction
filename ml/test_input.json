@@ -1,0 +1,13 @@
+{
+    "city": "chandigarh",
+    "locality": "vamana_arvindam",
+    "property_type": "apartment",
+    "area_sqft": 2154,
+    "bhk": 4,
+    "bath": 4,
+    "property_status": "ready_to_move",
+    "price_per_sqft": 14020,
+    "locality_avg_price": 14020,
+    "price_vs_locality_avg": 1.0,
+    "locality_listing_count": 15
+}

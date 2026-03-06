@@ -1,0 +1,24 @@
+﻿Original dataset shape: (6300, 4)
+Dataset shape after basic price filtering: (6300, 4)
+Dataset shape after numeric price parsing: (6262, 4)
+Dataset shape after removing multi-BHK listings: (6262, 4)
+Imputing 401 missing property_status values...
+Final dataset shape before saving: (5679, 12)
+
+Missing values count:
+city                      0
+locality                  0
+property_type             0
+area_sqft                 0
+bhk                       0
+bath                      0
+property_status           0
+price_per_sqft            0
+locality_avg_price        0
+price_vs_locality_avg     0
+locality_listing_count    0
+price                     0
+dtype: int64
+
+Successfully saved enhanced dataset to properties_clean_enhanced.csv!
+Successfully updated clean dataset at properties_clean.csv!
